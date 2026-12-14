@@ -36,8 +36,8 @@
   <link rel="preload" as="font" type="font/woff2" href="fonts/poppins-700.woff2" crossorigin>
 
   <!-- Preload hero -->
-  <link rel="preload" as="image" href="images/loja-hero-desk.jpg" media="(min-width:1024px)">
-  <link rel="preload" as="image" href="images/loja-hero.jpg" media="(max-width:1023px)">
+  <link rel="preload" as="image" type="image/webp" href="images/loja-hero-desk.webp" media="(min-width:1024px)">
+  <link rel="preload" as="image" type="image/webp" href="images/loja-hero.webp" imagesrcset="images/loja-hero-720.webp 720w, images/loja-hero.webp 1080w" imagesizes="calc(100vw - 32px)" media="(max-width:1023px)">
 
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TMD4QCKR');</script>
@@ -115,9 +115,9 @@
     .text-fluid-md{font-size:clamp(1.25rem,2vw + 0.5rem,1.75rem);line-height:1.3}
 
     /* BG patterns */
-    .bg-pattern-red{background:#bf3033 url('images/fundo%20vermelho.png') center/cover no-repeat}
-    .bg-pattern-dark{background:#1f1f1f url('images/fundo%20preto.png') center/cover no-repeat}
-    .bg-pattern-gray{background:#dbdbdb url('images/fundo%20cinza.png') center/cover no-repeat}
+    .bg-pattern-red{background:#bf3033 url('images/fundo-vermelho.webp') center/cover no-repeat}
+    .bg-pattern-dark{background:#1f1f1f url('images/fundo-preto.webp') center/cover no-repeat}
+    .bg-pattern-gray{background:#dbdbdb url('images/fundo-cinza.webp') center/cover no-repeat}
   </style>
   <!-- Tailwind (gerado: ver tools/tailwind.config.cjs) -->
   <link rel="stylesheet" href="css/tailwind.css">
@@ -160,7 +160,7 @@
   <header class="site-header py-3 lg:py-4" id="site-header">
     <div class="max-w-container mx-auto px-4 lg:px-5 flex items-center">
       <a href="#hero" class="flex-shrink-0" aria-label="Molas Kuzma, voltar ao topo">
-        <img src="images/KUZMA_65ANOS.png" alt="Molas Kuzma, 65 anos" class="logo-img" width="180" height="82">
+        <img src="images/KUZMA_65ANOS.webp" alt="Molas Kuzma, 65 anos" class="logo-img" width="180" height="82">
       </a>
 
       <!-- Desktop nav -->
@@ -243,7 +243,7 @@
             <!-- Foto mobile -->
             <div class="lg:hidden mt-10">
               <div class="rounded-2xl overflow-hidden shadow-2xl">
-                <img src="images/loja-hero.jpg" alt="Fachada da oficina Molas Kuzma com veículos da frota e ônibus no pátio" class="w-full h-auto object-cover" width="1080" height="684" loading="eager" fetchpriority="high">
+                <img src="images/loja-hero.webp" srcset="images/loja-hero-720.webp 720w, images/loja-hero.webp 1080w" sizes="calc(100vw - 32px)" alt="Fachada da oficina Molas Kuzma com veículos da frota e ônibus no pátio" class="w-full h-auto object-cover" width="1080" height="684" loading="eager" fetchpriority="high">
               </div>
             </div>
           </div>
@@ -251,7 +251,7 @@
           <!-- Image -->
           <div class="hidden lg:block lg:scale-110 origin-center">
             <div class="rounded-2xl overflow-hidden shadow-2xl">
-              <img src="images/loja-hero-desk.jpg" alt="Fachada da oficina Molas Kuzma com veículos da frota e ônibus Rimatur no pátio" class="w-full h-auto object-cover" width="1349" height="976" loading="eager" fetchpriority="high">
+              <img src="images/loja-hero-desk.webp" alt="Fachada da oficina Molas Kuzma com veículos da frota e ônibus Rimatur no pátio" class="w-full h-auto object-cover" width="1349" height="976" loading="eager" fetchpriority="high">
             </div>
           </div>
         </div>
@@ -357,7 +357,7 @@
             <span class="text-brand font-semibold text-sm tracking-wider uppercase">Por que a Kuzma</span>
             <h2 class="text-fluid-lg font-bold text-dark mt-2 mb-8">A melhor oficina de suspensão em Curitiba</h2>
             <div class="rounded-2xl overflow-hidden shadow-xl mb-8">
-              <img src="images/alinhamento-opt.jpg" alt="Mecânico realizando alinhamento em veículo pesado na oficina Molas Kuzma" class="w-full h-auto object-cover" width="1038" height="800" loading="lazy" decoding="async">
+              <img src="images/alinhamento-opt.webp" alt="Mecânico realizando alinhamento em veículo pesado na oficina Molas Kuzma" class="w-full h-auto object-cover" width="1038" height="800" loading="lazy" decoding="async">
             </div>
             <a href="https://wa.me/5541987390432?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Molas%20Kuzma%20e%20quero%20agendar%20uma%20revis%C3%A3o." target="_blank" rel="noopener" class="btn btn-brand wa-link inline-flex" data-wa="cta-diferenciais">
               <svg class="w-5 h-5" aria-hidden="true"><use href="#i-whatsapp"/></svg>
@@ -437,7 +437,7 @@
           </div>
           <div class="reveal">
             <div class="rounded-2xl overflow-hidden">
-              <img src="images/equipe-opt.jpg" alt="Equipe de profissionais da Molas Kuzma na oficina Linha Verde" class="w-full h-auto object-cover" width="1080" height="610" loading="lazy" decoding="async">
+              <img src="images/equipe-opt.webp" alt="Equipe de profissionais da Molas Kuzma na oficina Linha Verde" class="w-full h-auto object-cover" width="1080" height="610" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -659,7 +659,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div class="reveal">
             <div class="rounded-2xl overflow-hidden shadow-xl">
-              <img src="images/loja-02-opt.jpg" alt="Vista aérea da oficina Molas Kuzma na Linha Verde, Curitiba, com caminhões no pátio e a cidade ao fundo" class="w-full h-auto object-cover" width="912" height="800" loading="lazy" decoding="async">
+              <img src="images/loja-02-opt.webp" alt="Vista aérea da oficina Molas Kuzma na Linha Verde, Curitiba, com caminhões no pátio e a cidade ao fundo" class="w-full h-auto object-cover" width="912" height="800" loading="lazy" decoding="async">
             </div>
           </div>
           <div class="reveal text-center lg:text-left">
@@ -808,7 +808,7 @@
         <!-- Marca -->
         <div>
           <a href="#hero" aria-label="Molas Kuzma, voltar ao topo">
-            <img src="images/Molas-Kuzma%20-%20linha%20branco.png" alt="Molas Kuzma" class="h-20 w-auto mb-4" width="200" height="60" loading="lazy" decoding="async">
+            <img src="images/molas-kuzma-linha-branco.webp" alt="Molas Kuzma" class="h-20 w-auto mb-4" width="200" height="60" loading="lazy" decoding="async">
           </a>
         </div>
         <!-- Contato -->
